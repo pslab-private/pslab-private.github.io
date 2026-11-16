@@ -1,0 +1,53 @@
+{
+  "experiment_date": "2026-11-16",
+  "physics": "MuJoCo 4.0.1 CPU",
+  "timestep_s": 0.002,
+  "platform_kg": 0.5,
+  "payload_kg": 0.2,
+  "travel_m": 0.03,
+  "reference": "verified cubic trajectory generated for this fixture",
+  "reference_duration_s": 2.0,
+  "solve_s": 0.1393578999559395,
+  "metric_window_s": [
+    1,
+    3.0
+  ],
+  "results": [
+    {
+      "mode": "raw",
+      "rms_mm": 7.6321838089351886,
+      "max_abs_error_mm": 8.248161221024716,
+      "clip_count": 0
+    },
+    {
+      "mode": "robot",
+      "rms_mm": 1.9321376213741464,
+      "max_abs_error_mm": 1.9627833583202967,
+      "clip_count": 0
+    },
+    {
+      "mode": "loaded",
+      "rms_mm": 0.03567689275993181,
+      "max_abs_error_mm": 0.055225820757936334,
+      "clip_count": 0
+    }
+  ],
+  "release_observation": {
+    "position_m": [
+      0.24310598225651397,
+      5.839382687867371e-10,
+      0.493138762681252
+    ],
+    "linear_velocity_m_s": [
+      1.720614312739667,
+      5.1746287550032144e-11,
+      -1.1379078087528647
+    ]
+  },
+  "scope": "One fixed-base slide joint with a physically supported box; no frictional dexterous grasp or whole-body tracking claim.",
+  "release_capture_s": 3.2,
+  "horizontal_push_interval_s": [
+    3.0,
+    3.1
+  ]
+}
