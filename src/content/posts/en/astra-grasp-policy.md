@@ -4,7 +4,7 @@ description: "We compare attempts across 30 Astra cube sessions, then follow how
 coverImage: "/media/astra-grasp-policy/wrist-frames.webp"
 pubDatetime: 2026-11-27T07:19:30.036Z
 tags: ["로보틱스", "물리 시뮬레이션", "MuJoCo"]
-draft: true
+draft: false
 ---
 
 ## Moving a red cube onto a blue tray

@@ -4,7 +4,7 @@ description: "Astra가 큐브를 옮긴 30개 세션의 시도 횟수를 살펴�
 coverImage: "/media/astra-grasp-policy/wrist-frames.webp"
 pubDatetime: 2026-11-27T07:19:30.036Z
 tags: ["로보틱스", "물리 시뮬레이션", "MuJoCo"]
-draft: true
+draft: false
 ---
 
 ## 빨간 큐브를 파란 트레이로 옮기기
