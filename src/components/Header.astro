@@ -16,28 +16,37 @@ const links = [
   { path: "tags", label: t.nav.tags },
   { path: "about", label: t.nav.about },
 ];
+// The company logo leads back to the company site (in the reader's language);
+// the NOTES label beside it leads to the blog home.
+const companyUrl =
+  locale === "en"
+    ? new URL("en/", config.site.profile).href
+    : config.site.profile;
 ---
 
 <a id="skip-to-content" href="#main-content" class="skip-link"
   >{t.a11y.skipToContent}</a
 >
 <header class="site-header app-layout">
-  <a
-    class="brand"
-    href={getRelativeLocaleUrl(locale, "")}
-    aria-label={`${config.site.title} ${t.nav.home}`}
-  >
-    <span class="brand-logo-frame"
+  <div class="brand">
+    <a
+      class="brand-logo-frame"
+      href={companyUrl}
+      aria-label={`PHYSICS SiM Lab ${t.site.companyWebsite}`}
       ><img
         class="company-logo"
         src={getAssetPath("brand/pslab-logo.png")}
-        alt="PHYSICS SiM Lab"
+        alt=""
         width="184"
         height="42"
-      /></span
+      /></a
     >
-    <span class="brand-tech">NOTES</span>
-  </a>
+    <a
+      class="brand-tech"
+      href={getRelativeLocaleUrl(locale, "")}
+      aria-label={`${config.site.title} ${t.nav.home}`}>NOTES</a
+    >
+  </div>
   <nav aria-label={t.site.mainMenu}>
     {
       links.map(link => (
