@@ -592,6 +592,12 @@ main > p.italic {
   font-size: 0.82em;
   line-height: 1.8;
 }
+.app-prose figcaption .lean-pass {
+  color: light-dark(#007a70, #60dfc0);
+}
+.app-prose figcaption .lean-deferred {
+  color: light-dark(#b33b23, #ffab82);
+}
 .app-prose .stages {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));

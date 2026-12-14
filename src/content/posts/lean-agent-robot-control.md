@@ -240,11 +240,11 @@ F01에서 중지는 분명 블록의 왼쪽을 누르고 있었다. 그런데 �
 <div class="stages" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,max(295px,50% - 9px)),1fr));gap:28px 16px">
 <figure>
 <img src="/media/lean-agent-robot-control/f01.webp" alt="F01 · 다리 모양 · 실패. 옆과 정면에서 본 3D와 같은 순간의 단면도. 엄지를 오른쪽에 대고 검지와 중지로 마주 잡아라." width="1800" height="1548" loading="lazy" decoding="async" style="margin:0">
-<figcaption style="font-size:.85em;line-height:1.55;opacity:1;margin:.55em 0 0;text-align:left;word-break:keep-all;overflow-wrap:anywhere"><strong>F01 · 다리 모양 · 실패</strong><br><strong>Astra</strong>　엄지를 오른쪽에 대고 검지와 중지로 마주 잡아라.<br><strong>Lean</strong>　보류. 두 쌍 모두 중심 오른쪽만 받친다.</figcaption>
+<figcaption style="font-size:.85em;line-height:1.55;opacity:1;margin:.55em 0 0;text-align:left;word-break:keep-all;overflow-wrap:anywhere"><strong>F01 · 다리 모양 · 실패</strong><br><strong>Astra</strong>　엄지를 오른쪽에 대고 검지와 중지로 마주 잡아라.<br><strong class="lean-deferred">Lean</strong>　보류. 두 쌍 모두 중심 오른쪽만 받친다.</figcaption>
 </figure>
 <figure>
 <img src="/media/lean-agent-robot-control/r01.webp" alt="R01 · 다시 잡기 · 성공. 옆과 정면에서 본 3D와 같은 순간의 단면도. 세 손가락 모양을 유지한 채 손 전체를 왼쪽으로 옮겨라." width="1800" height="1548" loading="lazy" decoding="async" style="margin:0">
-<figcaption style="font-size:.85em;line-height:1.55;opacity:1;margin:.55em 0 0;text-align:left;word-break:keep-all;overflow-wrap:anywhere"><strong>R01 · 다시 잡기 · 성공</strong><br><strong>Astra</strong>　세 손가락 모양을 유지한 채 손 전체를 왼쪽으로 옮겨라.<br><strong>Lean</strong>　통과. 두 중점이 중심에서 같은 거리만큼 떨어져 있다.</figcaption>
+<figcaption style="font-size:.85em;line-height:1.55;opacity:1;margin:.55em 0 0;text-align:left;word-break:keep-all;overflow-wrap:anywhere"><strong>R01 · 다시 잡기 · 성공</strong><br><strong>Astra</strong>　세 손가락 모양을 유지한 채 손 전체를 왼쪽으로 옮겨라.<br><strong class="lean-pass">Lean</strong>　통과. 두 중점이 중심에서 같은 거리만큼 떨어져 있다.</figcaption>
 </figure>
 </div>
 
@@ -259,98 +259,106 @@ Astra가 다음 자세를 고를 때는 “조금 더 세게 잡아 봐”보다
 <div class="stages" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,max(295px,50% - 9px)),1fr));gap:28px 16px">
 <figure>
 <img src="/media/lean-agent-robot-control/s01.webp" alt="S01 · 다리 모양 · 성공. 옆과 정면에서 본 3D와 같은 순간의 단면도. 엄지는 중앙 왼쪽에, 맞은편엔 검지와 중지를 대라." width="1800" height="1548" loading="lazy" decoding="async" style="margin:0">
-<figcaption style="font-size:.85em;line-height:1.55;opacity:1;margin:.55em 0 0;text-align:left;word-break:keep-all;overflow-wrap:anywhere"><strong>S01 · 다리 모양 · 성공</strong><br><strong>Astra</strong>　엄지는 중앙 왼쪽에, 맞은편엔 검지와 중지를 대라.<br><strong>Lean</strong>　통과. 두 쌍이 중심의 양쪽을 받친다.</figcaption>
+<figcaption style="font-size:.85em;line-height:1.55;opacity:1;margin:.55em 0 0;text-align:left;word-break:keep-all;overflow-wrap:anywhere"><strong>S01 · 다리 모양 · 성공</strong><br><strong>Astra</strong>　엄지는 중앙 왼쪽에, 맞은편엔 검지와 중지를 대라.<br><strong class="lean-pass">Lean</strong>　통과. 두 쌍이 중심의 양쪽을 받친다.</figcaption>
 </figure>
 <figure>
 <img src="/media/lean-agent-robot-control/s13.webp" alt="S13 · 다리 모양 · 성공. 옆과 정면에서 본 3D와 같은 순간의 단면도. 엄지는 중앙 오른쪽에, 맞은편엔 중지와 약지를 대라." width="1800" height="1548" loading="lazy" decoding="async" style="margin:0">
-<figcaption style="font-size:.85em;line-height:1.55;opacity:1;margin:.55em 0 0;text-align:left;word-break:keep-all;overflow-wrap:anywhere"><strong>S13 · 다리 모양 · 성공</strong><br><strong>Astra</strong>　엄지는 중앙 오른쪽에, 맞은편엔 중지와 약지를 대라.<br><strong>Lean</strong>　통과. 약지와 짝지으면 중심 왼쪽을 받친다.</figcaption>
+<figcaption style="font-size:.85em;line-height:1.55;opacity:1;margin:.55em 0 0;text-align:left;word-break:keep-all;overflow-wrap:anywhere"><strong>S13 · 다리 모양 · 성공</strong><br><strong>Astra</strong>　엄지는 중앙 오른쪽에, 맞은편엔 중지와 약지를 대라.<br><strong class="lean-pass">Lean</strong>　통과. 약지와 짝지으면 중심 왼쪽을 받친다.</figcaption>
 </figure>
 <figure>
 <img src="/media/lean-agent-robot-control/s02.webp" alt="S02 · 벽돌 · 성공. 옆과 정면에서 본 3D와 같은 순간의 단면도. 엄지를 가운데 대고 검지부터 약지까지 넓게 펴라." width="1800" height="1548" loading="lazy" decoding="async" style="margin:0">
-<figcaption style="font-size:.85em;line-height:1.55;opacity:1;margin:.55em 0 0;text-align:left;word-break:keep-all;overflow-wrap:anywhere"><strong>S02 · 벽돌 · 성공</strong><br><strong>Astra</strong>　엄지를 가운데 대고 검지부터 약지까지 넓게 펴라.<br><strong>Lean</strong>　통과. 세 중점이 질량중심 양쪽에 있다.</figcaption>
+<figcaption style="font-size:.85em;line-height:1.55;opacity:1;margin:.55em 0 0;text-align:left;word-break:keep-all;overflow-wrap:anywhere"><strong>S02 · 벽돌 · 성공</strong><br><strong>Astra</strong>　엄지를 가운데 대고 검지부터 약지까지 넓게 펴라.<br><strong class="lean-pass">Lean</strong>　통과. 세 중점이 질량중심 양쪽에 있다.</figcaption>
 </figure>
 <figure>
 <img src="/media/lean-agent-robot-control/s14.webp" alt="S14 · 벽돌 · 성공. 옆과 정면에서 본 3D와 같은 순간의 단면도. 엄지와 맞은편 검지·중지를 같은 높이에 가깝게 대라." width="1800" height="1548" loading="lazy" decoding="async" style="margin:0">
-<figcaption style="font-size:.85em;line-height:1.55;opacity:1;margin:.55em 0 0;text-align:left;word-break:keep-all;overflow-wrap:anywhere"><strong>S14 · 벽돌 · 성공</strong><br><strong>Astra</strong>　엄지와 맞은편 검지·중지를 같은 높이에 가깝게 대라.<br><strong>Lean</strong>　통과. 세 손가락으로 여덟 하중을 버틸 수 있다.</figcaption>
+<figcaption style="font-size:.85em;line-height:1.55;opacity:1;margin:.55em 0 0;text-align:left;word-break:keep-all;overflow-wrap:anywhere"><strong>S14 · 벽돌 · 성공</strong><br><strong>Astra</strong>　엄지와 맞은편 검지·중지를 같은 높이에 가깝게 대라.<br><strong class="lean-pass">Lean</strong>　통과. 세 손가락으로 여덟 하중을 버틸 수 있다.</figcaption>
 </figure>
 <figure>
 <img src="/media/lean-agent-robot-control/s03.webp" alt="S03 · 병 모양 · 성공. 옆과 정면에서 본 3D와 같은 순간의 단면도. 엄지를 중지와 약지보다 조금 높게 대라." width="1800" height="1548" loading="lazy" decoding="async" style="margin:0">
-<figcaption style="font-size:.85em;line-height:1.55;opacity:1;margin:.55em 0 0;text-align:left;word-break:keep-all;overflow-wrap:anywhere"><strong>S03 · 병 모양 · 성공</strong><br><strong>Astra</strong>　엄지를 중지와 약지보다 조금 높게 대라.<br><strong>Lean</strong>　통과. 중지와 약지에 힘을 나눠 중심을 받칠 수 있다.</figcaption>
+<figcaption style="font-size:.85em;line-height:1.55;opacity:1;margin:.55em 0 0;text-align:left;word-break:keep-all;overflow-wrap:anywhere"><strong>S03 · 병 모양 · 성공</strong><br><strong>Astra</strong>　엄지를 중지와 약지보다 조금 높게 대라.<br><strong class="lean-pass">Lean</strong>　통과. 중지와 약지에 힘을 나눠 중심을 받칠 수 있다.</figcaption>
 </figure>
 <figure>
 <img src="/media/lean-agent-robot-control/s15.webp" alt="S15 · 병 모양 · 성공. 옆과 정면에서 본 3D와 같은 순간의 단면도. 엄지를 높이고 맞은편에 검지부터 약지까지 대라." width="1800" height="1548" loading="lazy" decoding="async" style="margin:0">
-<figcaption style="font-size:.85em;line-height:1.55;opacity:1;margin:.55em 0 0;text-align:left;word-break:keep-all;overflow-wrap:anywhere"><strong>S15 · 병 모양 · 성공</strong><br><strong>Astra</strong>　엄지를 높이고 맞은편에 검지부터 약지까지 대라.<br><strong>Lean</strong>　보류. 계획한 약지 접점을 찾지 못했다.</figcaption>
+<figcaption style="font-size:.85em;line-height:1.55;opacity:1;margin:.55em 0 0;text-align:left;word-break:keep-all;overflow-wrap:anywhere"><strong>S15 · 병 모양 · 성공</strong><br><strong>Astra</strong>　엄지를 높이고 맞은편에 검지부터 약지까지 대라.<br><strong class="lean-deferred">Lean</strong>　보류. 계획한 약지 접점을 찾지 못했다.</figcaption>
 </figure>
 <figure>
 <img src="/media/lean-agent-robot-control/s04.webp" alt="S04 · 육각 기둥 · 성공. 옆과 정면에서 본 3D와 같은 순간의 단면도. 엄지를 높게 대고 반대 면을 검지·중지·약지로 눌러라." width="1800" height="1548" loading="lazy" decoding="async" style="margin:0">
-<figcaption style="font-size:.85em;line-height:1.55;opacity:1;margin:.55em 0 0;text-align:left;word-break:keep-all;overflow-wrap:anywhere"><strong>S04 · 육각 기둥 · 성공</strong><br><strong>Astra</strong>　엄지를 높게 대고 반대 면을 검지·중지·약지로 눌러라.<br><strong>Lean</strong>　통과. 높이 차로 생기는 회전을 힘 배분으로 막을 수 있다.</figcaption>
+<figcaption style="font-size:.85em;line-height:1.55;opacity:1;margin:.55em 0 0;text-align:left;word-break:keep-all;overflow-wrap:anywhere"><strong>S04 · 육각 기둥 · 성공</strong><br><strong>Astra</strong>　엄지를 높게 대고 반대 면을 검지·중지·약지로 눌러라.<br><strong class="lean-pass">Lean</strong>　통과. 높이 차로 생기는 회전을 힘 배분으로 막을 수 있다.</figcaption>
 </figure>
 <figure>
 <img src="/media/lean-agent-robot-control/s16.webp" alt="S16 · 육각 기둥 · 성공. 옆과 정면에서 본 3D와 같은 순간의 단면도. 엄지와 맞은편 중지·약지를 비슷한 높이로 맞춰라." width="1800" height="1548" loading="lazy" decoding="async" style="margin:0">
-<figcaption style="font-size:.85em;line-height:1.55;opacity:1;margin:.55em 0 0;text-align:left;word-break:keep-all;overflow-wrap:anywhere"><strong>S16 · 육각 기둥 · 성공</strong><br><strong>Astra</strong>　엄지와 맞은편 중지·약지를 비슷한 높이로 맞춰라.<br><strong>Lean</strong>　통과. 약지 쪽과 중지 쪽 사이에 중심이 놓인다.</figcaption>
+<figcaption style="font-size:.85em;line-height:1.55;opacity:1;margin:.55em 0 0;text-align:left;word-break:keep-all;overflow-wrap:anywhere"><strong>S16 · 육각 기둥 · 성공</strong><br><strong>Astra</strong>　엄지와 맞은편 중지·약지를 비슷한 높이로 맞춰라.<br><strong class="lean-pass">Lean</strong>　통과. 약지 쪽과 중지 쪽 사이에 중심이 놓인다.</figcaption>
 </figure>
 <figure>
 <img src="/media/lean-agent-robot-control/s05.webp" alt="S05 · 실 감개 · 성공. 옆과 정면에서 본 3D와 같은 순간의 단면도. 엄지를 살짝 높이고 중지와 약지로 반대편을 잡아라." width="1800" height="1548" loading="lazy" decoding="async" style="margin:0">
-<figcaption style="font-size:.85em;line-height:1.55;opacity:1;margin:.55em 0 0;text-align:left;word-break:keep-all;overflow-wrap:anywhere"><strong>S05 · 실 감개 · 성공</strong><br><strong>Astra</strong>　엄지를 살짝 높이고 중지와 약지로 반대편을 잡아라.<br><strong>Lean</strong>　통과. 두 중점 사이에서 중심을 받칠 수 있다.</figcaption>
+<figcaption style="font-size:.85em;line-height:1.55;opacity:1;margin:.55em 0 0;text-align:left;word-break:keep-all;overflow-wrap:anywhere"><strong>S05 · 실 감개 · 성공</strong><br><strong>Astra</strong>　엄지를 살짝 높이고 중지와 약지로 반대편을 잡아라.<br><strong class="lean-pass">Lean</strong>　통과. 두 중점 사이에서 중심을 받칠 수 있다.</figcaption>
 </figure>
 <figure>
 <img src="/media/lean-agent-robot-control/s17.webp" alt="S17 · 실 감개 · 성공. 옆과 정면에서 본 3D와 같은 순간의 단면도. 엄지는 왼쪽 위에, 검지와 중지는 그보다 낮게 대라." width="1800" height="1548" loading="lazy" decoding="async" style="margin:0">
-<figcaption style="font-size:.85em;line-height:1.55;opacity:1;margin:.55em 0 0;text-align:left;word-break:keep-all;overflow-wrap:anywhere"><strong>S17 · 실 감개 · 성공</strong><br><strong>Astra</strong>　엄지는 왼쪽 위에, 검지와 중지는 그보다 낮게 대라.<br><strong>Lean</strong>　통과. 높이가 달라도 여덟 하중에서 균형이 잡힌다.</figcaption>
+<figcaption style="font-size:.85em;line-height:1.55;opacity:1;margin:.55em 0 0;text-align:left;word-break:keep-all;overflow-wrap:anywhere"><strong>S17 · 실 감개 · 성공</strong><br><strong>Astra</strong>　엄지는 왼쪽 위에, 검지와 중지는 그보다 낮게 대라.<br><strong class="lean-pass">Lean</strong>　통과. 높이가 달라도 여덟 하중에서 균형이 잡힌다.</figcaption>
 </figure>
 <figure>
 <img src="/media/lean-agent-robot-control/s06.webp" alt="S06 · 집 모양 · 성공. 옆과 정면에서 본 3D와 같은 순간의 단면도. 엄지는 가운데에, 검지·중지·약지는 아래쪽에 펼쳐라." width="1800" height="1548" loading="lazy" decoding="async" style="margin:0">
-<figcaption style="font-size:.85em;line-height:1.55;opacity:1;margin:.55em 0 0;text-align:left;word-break:keep-all;overflow-wrap:anywhere"><strong>S06 · 집 모양 · 성공</strong><br><strong>Astra</strong>　엄지는 가운데에, 검지·중지·약지는 아래쪽에 펼쳐라.<br><strong>Lean</strong>　통과. 세 쌍이 받칠 수 있는 범위에 중심이 든다.</figcaption>
+<figcaption style="font-size:.85em;line-height:1.55;opacity:1;margin:.55em 0 0;text-align:left;word-break:keep-all;overflow-wrap:anywhere"><strong>S06 · 집 모양 · 성공</strong><br><strong>Astra</strong>　엄지는 가운데에, 검지·중지·약지는 아래쪽에 펼쳐라.<br><strong class="lean-pass">Lean</strong>　통과. 세 쌍이 받칠 수 있는 범위에 중심이 든다.</figcaption>
 </figure>
 <figure>
 <img src="/media/lean-agent-robot-control/s18.webp" alt="S18 · 집 모양 · 성공. 옆과 정면에서 본 3D와 같은 순간의 단면도. 엄지는 중앙 오른쪽에 대고 중지와 약지로 마주 잡아라." width="1800" height="1548" loading="lazy" decoding="async" style="margin:0">
-<figcaption style="font-size:.85em;line-height:1.55;opacity:1;margin:.55em 0 0;text-align:left;word-break:keep-all;overflow-wrap:anywhere"><strong>S18 · 집 모양 · 성공</strong><br><strong>Astra</strong>　엄지는 중앙 오른쪽에 대고 중지와 약지로 마주 잡아라.<br><strong>Lean</strong>　통과. 엄지와 약지가 왼쪽도 받쳐 준다.</figcaption>
+<figcaption style="font-size:.85em;line-height:1.55;opacity:1;margin:.55em 0 0;text-align:left;word-break:keep-all;overflow-wrap:anywhere"><strong>S18 · 집 모양 · 성공</strong><br><strong>Astra</strong>　엄지는 중앙 오른쪽에 대고 중지와 약지로 마주 잡아라.<br><strong class="lean-pass">Lean</strong>　통과. 엄지와 약지가 왼쪽도 받쳐 준다.</figcaption>
 </figure>
 <figure>
 <img src="/media/lean-agent-robot-control/s07.webp" alt="S07 · 손잡이 · 성공. 옆과 정면에서 본 3D와 같은 순간의 단면도. 약지는 왼쪽, 중지는 오른쪽에 놓고 엄지와 마주 잡아라." width="1800" height="1548" loading="lazy" decoding="async" style="margin:0">
-<figcaption style="font-size:.85em;line-height:1.55;opacity:1;margin:.55em 0 0;text-align:left;word-break:keep-all;overflow-wrap:anywhere"><strong>S07 · 손잡이 · 성공</strong><br><strong>Astra</strong>　약지는 왼쪽, 중지는 오른쪽에 놓고 엄지와 마주 잡아라.<br><strong>Lean</strong>　통과. 두 쌍에 무게를 나눠 균형을 잡을 수 있다.</figcaption>
+<figcaption style="font-size:.85em;line-height:1.55;opacity:1;margin:.55em 0 0;text-align:left;word-break:keep-all;overflow-wrap:anywhere"><strong>S07 · 손잡이 · 성공</strong><br><strong>Astra</strong>　약지는 왼쪽, 중지는 오른쪽에 놓고 엄지와 마주 잡아라.<br><strong class="lean-pass">Lean</strong>　통과. 두 쌍에 무게를 나눠 균형을 잡을 수 있다.</figcaption>
 </figure>
 <figure>
 <img src="/media/lean-agent-robot-control/s19.webp" alt="S19 · 손잡이 · 성공. 옆과 정면에서 본 3D와 같은 순간의 단면도. 엄지를 중앙 위쪽에 대고 검지부터 약지까지 펴라." width="1800" height="1548" loading="lazy" decoding="async" style="margin:0">
-<figcaption style="font-size:.85em;line-height:1.55;opacity:1;margin:.55em 0 0;text-align:left;word-break:keep-all;overflow-wrap:anywhere"><strong>S19 · 손잡이 · 성공</strong><br><strong>Astra</strong>　엄지를 중앙 위쪽에 대고 검지부터 약지까지 펴라.<br><strong>Lean</strong>　통과. 세 쌍의 중점이 중심 양쪽에 있다.</figcaption>
+<figcaption style="font-size:.85em;line-height:1.55;opacity:1;margin:.55em 0 0;text-align:left;word-break:keep-all;overflow-wrap:anywhere"><strong>S19 · 손잡이 · 성공</strong><br><strong>Astra</strong>　엄지를 중앙 위쪽에 대고 검지부터 약지까지 펴라.<br><strong class="lean-pass">Lean</strong>　통과. 세 쌍의 중점이 중심 양쪽에 있다.</figcaption>
 </figure>
 <figure>
 <img src="/media/lean-agent-robot-control/s08.webp" alt="S08 · 팔각 고리 · 성공. 옆과 정면에서 본 3D와 같은 순간의 단면도. 엄지와 맞은편 검지·중지를 비슷한 높이에 대라." width="1800" height="1548" loading="lazy" decoding="async" style="margin:0">
-<figcaption style="font-size:.85em;line-height:1.55;opacity:1;margin:.55em 0 0;text-align:left;word-break:keep-all;overflow-wrap:anywhere"><strong>S08 · 팔각 고리 · 성공</strong><br><strong>Astra</strong>　엄지와 맞은편 검지·중지를 비슷한 높이에 대라.<br><strong>Lean</strong>　통과. 세 손가락으로 여덟 하중을 모두 받칠 수 있다.</figcaption>
+<figcaption style="font-size:.85em;line-height:1.55;opacity:1;margin:.55em 0 0;text-align:left;word-break:keep-all;overflow-wrap:anywhere"><strong>S08 · 팔각 고리 · 성공</strong><br><strong>Astra</strong>　엄지와 맞은편 검지·중지를 비슷한 높이에 대라.<br><strong class="lean-pass">Lean</strong>　통과. 세 손가락으로 여덟 하중을 모두 받칠 수 있다.</figcaption>
 </figure>
 <figure>
 <img src="/media/lean-agent-robot-control/s20.webp" alt="S20 · 팔각 고리 · 성공. 옆과 정면에서 본 3D와 같은 순간의 단면도. 엄지는 조금 높게, 맞은편엔 중지와 약지를 대라." width="1800" height="1548" loading="lazy" decoding="async" style="margin:0">
-<figcaption style="font-size:.85em;line-height:1.55;opacity:1;margin:.55em 0 0;text-align:left;word-break:keep-all;overflow-wrap:anywhere"><strong>S20 · 팔각 고리 · 성공</strong><br><strong>Astra</strong>　엄지는 조금 높게, 맞은편엔 중지와 약지를 대라.<br><strong>Lean</strong>　통과. 두 중점이 고리의 중심을 양쪽에서 감싼다.</figcaption>
+<figcaption style="font-size:.85em;line-height:1.55;opacity:1;margin:.55em 0 0;text-align:left;word-break:keep-all;overflow-wrap:anywhere"><strong>S20 · 팔각 고리 · 성공</strong><br><strong>Astra</strong>　엄지는 조금 높게, 맞은편엔 중지와 약지를 대라.<br><strong class="lean-pass">Lean</strong>　통과. 두 중점이 고리의 중심을 양쪽에서 감싼다.</figcaption>
 </figure>
 <figure>
 <img src="/media/lean-agent-robot-control/s09.webp" alt="S09 · 아령 · 성공. 옆과 정면에서 본 3D와 같은 순간의 단면도. 엄지는 중앙에 대고 검지와 약지를 양쪽으로 벌려라." width="1800" height="1548" loading="lazy" decoding="async" style="margin:0">
-<figcaption style="font-size:.85em;line-height:1.55;opacity:1;margin:.55em 0 0;text-align:left;word-break:keep-all;overflow-wrap:anywhere"><strong>S09 · 아령 · 성공</strong><br><strong>Astra</strong>　엄지는 중앙에 대고 검지와 약지를 양쪽으로 벌려라.<br><strong>Lean</strong>　통과. 양 끝의 중점 사이에 질량중심이 있다.</figcaption>
+<figcaption style="font-size:.85em;line-height:1.55;opacity:1;margin:.55em 0 0;text-align:left;word-break:keep-all;overflow-wrap:anywhere"><strong>S09 · 아령 · 성공</strong><br><strong>Astra</strong>　엄지는 중앙에 대고 검지와 약지를 양쪽으로 벌려라.<br><strong class="lean-pass">Lean</strong>　통과. 양 끝의 중점 사이에 질량중심이 있다.</figcaption>
 </figure>
 <figure>
 <img src="/media/lean-agent-robot-control/s21.webp" alt="S21 · 아령 · 성공. 옆과 정면에서 본 3D와 같은 순간의 단면도. 엄지는 중앙 왼쪽에, 검지와 중지는 더 낮게 대라." width="1800" height="1548" loading="lazy" decoding="async" style="margin:0">
-<figcaption style="font-size:.85em;line-height:1.55;opacity:1;margin:.55em 0 0;text-align:left;word-break:keep-all;overflow-wrap:anywhere"><strong>S21 · 아령 · 성공</strong><br><strong>Astra</strong>　엄지는 중앙 왼쪽에, 검지와 중지는 더 낮게 대라.<br><strong>Lean</strong>　통과. 검지와 짝지으면 중심 오른쪽도 받친다.</figcaption>
+<figcaption style="font-size:.85em;line-height:1.55;opacity:1;margin:.55em 0 0;text-align:left;word-break:keep-all;overflow-wrap:anywhere"><strong>S21 · 아령 · 성공</strong><br><strong>Astra</strong>　엄지는 중앙 왼쪽에, 검지와 중지는 더 낮게 대라.<br><strong class="lean-pass">Lean</strong>　통과. 검지와 짝지으면 중심 오른쪽도 받친다.</figcaption>
 </figure>
 <figure>
 <img src="/media/lean-agent-robot-control/s10.webp" alt="S10 · 원판 · 성공. 옆과 정면에서 본 3D와 같은 순간의 단면도. 엄지와 마주 보게 중지를 오른쪽, 약지를 왼쪽에 대라." width="1800" height="1548" loading="lazy" decoding="async" style="margin:0">
-<figcaption style="font-size:.85em;line-height:1.55;opacity:1;margin:.55em 0 0;text-align:left;word-break:keep-all;overflow-wrap:anywhere"><strong>S10 · 원판 · 성공</strong><br><strong>Astra</strong>　엄지와 마주 보게 중지를 오른쪽, 약지를 왼쪽에 대라.<br><strong>Lean</strong>　통과. 두 쌍으로 원판 중심을 받칠 수 있다.</figcaption>
+<figcaption style="font-size:.85em;line-height:1.55;opacity:1;margin:.55em 0 0;text-align:left;word-break:keep-all;overflow-wrap:anywhere"><strong>S10 · 원판 · 성공</strong><br><strong>Astra</strong>　엄지와 마주 보게 중지를 오른쪽, 약지를 왼쪽에 대라.<br><strong class="lean-pass">Lean</strong>　통과. 두 쌍으로 원판 중심을 받칠 수 있다.</figcaption>
 </figure>
 <figure>
 <img src="/media/lean-agent-robot-control/s22.webp" alt="S22 · 원판 · 성공. 옆과 정면에서 본 3D와 같은 순간의 단면도. 엄지와 검지·중지를 거의 같은 높이로 맞춰라." width="1800" height="1548" loading="lazy" decoding="async" style="margin:0">
-<figcaption style="font-size:.85em;line-height:1.55;opacity:1;margin:.55em 0 0;text-align:left;word-break:keep-all;overflow-wrap:anywhere"><strong>S22 · 원판 · 성공</strong><br><strong>Astra</strong>　엄지와 검지·중지를 거의 같은 높이로 맞춰라.<br><strong>Lean</strong>　통과. 세 손가락의 마찰 한도 안에서 균형이 잡힌다.</figcaption>
+<figcaption style="font-size:.85em;line-height:1.55;opacity:1;margin:.55em 0 0;text-align:left;word-break:keep-all;overflow-wrap:anywhere"><strong>S22 · 원판 · 성공</strong><br><strong>Astra</strong>　엄지와 검지·중지를 거의 같은 높이로 맞춰라.<br><strong class="lean-pass">Lean</strong>　통과. 세 손가락의 마찰 한도 안에서 균형이 잡힌다.</figcaption>
 </figure>
 <figure>
 <img src="/media/lean-agent-robot-control/s11.webp" alt="S11 · T자 블록 · 성공. 옆과 정면에서 본 3D와 같은 순간의 단면도. 엄지는 중앙 오른쪽에, 맞은편엔 검지와 중지를 대라." width="1800" height="1548" loading="lazy" decoding="async" style="margin:0">
-<figcaption style="font-size:.85em;line-height:1.55;opacity:1;margin:.55em 0 0;text-align:left;word-break:keep-all;overflow-wrap:anywhere"><strong>S11 · T자 블록 · 성공</strong><br><strong>Astra</strong>　엄지는 중앙 오른쪽에, 맞은편엔 검지와 중지를 대라.<br><strong>Lean</strong>　통과. 엄지와 중지의 중점은 중심 왼쪽에 있다.</figcaption>
+<figcaption style="font-size:.85em;line-height:1.55;opacity:1;margin:.55em 0 0;text-align:left;word-break:keep-all;overflow-wrap:anywhere"><strong>S11 · T자 블록 · 성공</strong><br><strong>Astra</strong>　엄지는 중앙 오른쪽에, 맞은편엔 검지와 중지를 대라.<br><strong class="lean-pass">Lean</strong>　통과. 엄지와 중지의 중점은 중심 왼쪽에 있다.</figcaption>
 </figure>
 <figure>
 <img src="/media/lean-agent-robot-control/s23.webp" alt="S23 · T자 블록 · 성공. 옆과 정면에서 본 3D와 같은 순간의 단면도. 엄지를 조금 높이고 중지와 약지를 벌려 잡아라." width="1800" height="1548" loading="lazy" decoding="async" style="margin:0">
-<figcaption style="font-size:.85em;line-height:1.55;opacity:1;margin:.55em 0 0;text-align:left;word-break:keep-all;overflow-wrap:anywhere"><strong>S23 · T자 블록 · 성공</strong><br><strong>Astra</strong>　엄지를 조금 높이고 중지와 약지를 벌려 잡아라.<br><strong>Lean</strong>　통과. 중지와 약지에 힘을 나눠 중심을 받칠 수 있다.</figcaption>
+<figcaption style="font-size:.85em;line-height:1.55;opacity:1;margin:.55em 0 0;text-align:left;word-break:keep-all;overflow-wrap:anywhere"><strong>S23 · T자 블록 · 성공</strong><br><strong>Astra</strong>　엄지를 조금 높이고 중지와 약지를 벌려 잡아라.<br><strong class="lean-pass">Lean</strong>　통과. 중지와 약지에 힘을 나눠 중심을 받칠 수 있다.</figcaption>
 </figure>
 <figure>
 <img src="/media/lean-agent-robot-control/s12.webp" alt="S12 · 사다리꼴 · 성공. 옆과 정면에서 본 3D와 같은 순간의 단면도. 엄지를 중앙에 두고 검지·중지·약지를 넓게 펴라." width="1800" height="1548" loading="lazy" decoding="async" style="margin:0">
-<figcaption style="font-size:.85em;line-height:1.55;opacity:1;margin:.55em 0 0;text-align:left;word-break:keep-all;overflow-wrap:anywhere"><strong>S12 · 사다리꼴 · 성공</strong><br><strong>Astra</strong>　엄지를 중앙에 두고 검지·중지·약지를 넓게 펴라.<br><strong>Lean</strong>　통과. 양 끝 중점 사이에서 균형을 잡을 수 있다.</figcaption>
+<figcaption style="font-size:.85em;line-height:1.55;opacity:1;margin:.55em 0 0;text-align:left;word-break:keep-all;overflow-wrap:anywhere"><strong>S12 · 사다리꼴 · 성공</strong><br><strong>Astra</strong>　엄지를 중앙에 두고 검지·중지·약지를 넓게 펴라.<br><strong class="lean-pass">Lean</strong>　통과. 양 끝 중점 사이에서 균형을 잡을 수 있다.</figcaption>
 </figure>
 <figure>
 <img src="/media/lean-agent-robot-control/s24.webp" alt="S24 · 사다리꼴 · 성공. 옆과 정면에서 본 3D와 같은 순간의 단면도. 엄지는 오른쪽에 대고 중지와 약지로 마주 잡아라." width="1800" height="1548" loading="lazy" decoding="async" style="margin:0">
-<figcaption style="font-size:.85em;line-height:1.55;opacity:1;margin:.55em 0 0;text-align:left;word-break:keep-all;overflow-wrap:anywhere"><strong>S24 · 사다리꼴 · 성공</strong><br><strong>Astra</strong>　엄지는 오른쪽에 대고 중지와 약지로 마주 잡아라.<br><strong>Lean</strong>　보류. 가장 왼쪽 중점도 중심 오른쪽에 있다.</figcaption>
+<figcaption style="font-size:.85em;line-height:1.55;opacity:1;margin:.55em 0 0;text-align:left;word-break:keep-all;overflow-wrap:anywhere"><strong>S24 · 사다리꼴 · 성공</strong><br><strong>Astra</strong>　엄지는 오른쪽에 대고 중지와 약지로 마주 잡아라.<br><strong class="lean-deferred">Lean</strong>　보류. 가장 왼쪽 중점도 중심 오른쪽에 있다.</figcaption>
 </figure>
 </div>
+
+## 다음에는 무엇을 확인할까?
+
+바로 위의 S12와 S24는 같은 사다리꼴 블록을 끝까지 놓치지 않았다. 그런데 S24에서는 블록이 손 안에서 더 많이 미끄러지고 돌아갔다. **같은 물체를 좀 더 안정적으로 잡으려면 무엇을 바꿔야 할까?**
+
+두 가지 방법을 비교해 보려 한다. 하나는 미끄러짐과 회전의 허용치를 낮춰 이미 만든 자세를 더 엄격하게 가려내는 것이다. 다른 하나는 Astra가 자세를 만들 때부터 어느 손가락을 어디에 대면 좋을지 안내하는 것이다. 같은 물체로 두 방법을 시험해, 미끄러짐과 회전이 얼마나 줄고 쓸 수 있는 자세가 몇 개나 남는지 살펴볼 생각이다.
+
+검사할 수 있는 파지 자세의 범위도 넓히고 싶다. 지금까지는 손가락 패드로 물체의 양쪽을 눌러 잡았다. 컵을 감싸 쥘 때처럼 **손가락 여러 마디와 손바닥이 함께 닿는 자세**에서는 어디에 무게가 얼마나 실릴까? 이때도 손을 움직이기 전에 힘의 균형을 Lean으로 확인해 보려 한다.
