@@ -362,3 +362,5 @@ Both S12 and S24 held the same trapezoidal block through all six pulls. In S24, 
 We plan to compare two approaches. We could tighten the limits on slip and rotation when screening existing poses. Or we could guide Astra as it generates a pose by suggesting where to place each finger. We'll try both approaches on the same objects and measure how much slip and rotation decrease and how many usable poses each approach leaves us with.
 
 We also want to check a wider range of grasps. So far, the finger pads have pressed against opposite sides of the object. When we wrap a hand around a cup, **several finger segments and the palm touch it together**. How much of the weight does each contact carry? We'd like to use Lean to check the balance of forces in these grasps before the hand moves.
+
+Our ultimate goal is to express the physics engine’s contact and friction calculations in Lean and build a mathematical model that predicts **how far the object will slip and how much it will rotate in the hand** over a time interval *t*.
