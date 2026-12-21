@@ -31,3 +31,6 @@ public/pagefind
 
 # docker compose
 compose.override.yaml
+
+# Unlisted article sources, original media and local share links
+/.unlisted/

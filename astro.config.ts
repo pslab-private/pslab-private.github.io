@@ -25,7 +25,9 @@ export default defineConfig({
     mdx(),
     sitemap({
       filter: page =>
-        config.features?.showArchives !== false || !/\/archives\/?$/.test(page),
+        !page.endsWith("/unlisted/") &&
+        (config.features?.showArchives !== false ||
+          !/\/archives\/?$/.test(page)),
     }),
     inlineTocDeprecation(),
     {
@@ -36,6 +38,7 @@ export default defineConfig({
           for (const [pattern, entrypoint] of [
             ["/", "index.astro"],
             ["/about", "about.astro"],
+            ["/unlisted", "unlisted.astro"],
             ["/search", "search.astro"],
             ["/404", "404.astro"],
             ["/archives", "archives/index.astro"],
@@ -89,6 +92,17 @@ export default defineConfig({
   },
   vite: {
     plugins: [tailwindcss()],
+    server: {
+      fs: {
+        deny: [
+          ".env",
+          ".env.*",
+          "*.{crt,pem}",
+          "**/.git/**",
+          "**/.unlisted/**",
+        ],
+      },
+    },
   },
   env: {
     schema: {

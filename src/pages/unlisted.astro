@@ -1,0 +1,128 @@
+---
+import { getLocale } from "@/i18n/locale";
+import "@/styles/global.css";
+import "pretendard/dist/web/variable/pretendardvariable-dynamic-subset.css";
+
+const locale = getLocale(Astro.routePattern);
+const ko = locale === "ko";
+---
+
+<!doctype html>
+<html lang={locale}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      name="robots"
+      content="noindex,nofollow,noarchive,nosnippet,noimageindex"
+    />
+    <meta name="referrer" content="no-referrer" />
+    <link rel="icon" href="/favicon.ico" />
+    <title>PSL Notes</title>
+  </head>
+  <body
+    class="bg-background font-app text-foreground"
+    data-pagefind-ignore="all"
+  >
+    <div class="app-layout">
+      <header class="site-header">
+        <a class="brand-logo-frame" href={ko ? "/" : "/en/"}>
+          <img
+            class="company-logo"
+            src="/brand/pslab-logo.png"
+            width="184"
+            height="42"
+            alt="PSL Notes"
+          />
+        </a>
+        <nav class="language-switch" aria-label={ko ? "언어" : "Language"}>
+          <a
+            hreflang="ko"
+            href="/unlisted/"
+            aria-current={ko ? "page" : undefined}>한국어</a
+          >
+          <a
+            hreflang="en"
+            href="/en/unlisted/"
+            aria-current={!ko ? "page" : undefined}>English</a
+          >
+        </nav>
+      </header>
+      <main id="main-content" class="mx-auto my-10 max-w-[800px]">
+        <p id="status" role="status">
+          {
+            ko
+              ? "이 글은 전체 공유 링크로 열 수 있습니다."
+              : "Open this article with its complete shared link."
+          }
+        </p>
+        <section id="post" hidden>
+          <p class="eyebrow mb-3">{ko ? "링크로 공유된 글" : "UNLISTED"}</p>
+          <h1 class="text-accent text-2xl font-bold sm:text-3xl"></h1>
+          <p class="post-summary"></p>
+          <time class="text-muted-foreground text-sm"></time>
+          <article id="article" class="app-prose mt-8 w-full"></article>
+        </section>
+      </main>
+      <footer class="border-t py-6 text-sm">
+        <a href="mailto:ask-psl@pslab.ai">ask-psl@pslab.ai</a>
+      </footer>
+    </div>
+    <script>
+      import { openPost, parseLink } from "@/utils/unlisted.mjs";
+      const language = document.documentElement.lang === "en" ? "en" : "ko";
+      const ko = language === "ko";
+      const status = document.querySelector<HTMLElement>("#status")!;
+      async function load() {
+        const { id, key } = parseLink(location.hash);
+        status.textContent = ko
+          ? "공유된 글을 여는 중입니다…"
+          : "Opening shared article…";
+        const res = await fetch("/unlisted/" + id + ".bin", {
+          credentials: "omit",
+          cache: "no-store",
+          redirect: "error",
+        });
+        if (!res.ok) throw new Error("Unavailable");
+        const bundle = await openPost(await res.arrayBuffer(), key);
+        const post = bundle[language];
+        const section = document.querySelector<HTMLElement>("#post")!;
+        const template = document.createElement("template");
+        // Only render authenticated, locally authored HTML. Resolve media before it reaches the document.
+        template.innerHTML = post.html;
+        for (const attr of ["src", "poster"]) {
+          for (const el of template.content.querySelectorAll(
+            "[" + attr + "]"
+          )) {
+            const source = el.getAttribute(attr)!;
+            if (!Object.hasOwn(bundle.media, source))
+              throw new Error("Missing media");
+            el.setAttribute(attr, bundle.media[source]);
+          }
+        }
+        section.querySelector("article")!.replaceChildren(template.content);
+        section.querySelector("h1")!.textContent = post.title;
+        section.querySelector(".post-summary")!.textContent = post.description;
+        const date = section.querySelector("time")!;
+        date.dateTime = post.date;
+        date.textContent = new Date(post.date).toLocaleDateString(language, {
+          dateStyle: "long",
+          timeZone: "Asia/Seoul",
+        });
+        for (const a of document.querySelectorAll<HTMLAnchorElement>(
+          "nav a[hreflang]"
+        ))
+          a.hash = location.hash;
+        status.hidden = true;
+        section.hidden = false;
+      }
+      window.addEventListener("hashchange", () => location.reload());
+      if (location.hash)
+        load().catch(() => {
+          status.textContent = ko
+            ? "글을 열 수 없습니다. 공유받은 링크 전체를 확인해 주세요."
+            : "Could not open this article. Check the complete shared link.";
+        });
+    </script>
+  </body>
+</html>

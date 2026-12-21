@@ -78,6 +78,20 @@ assert.ok(
   "한국어 RSS에 영어 글 포함"
 );
 assert.ok(englishFeed.includes(site + "/en/posts/"), "영어 RSS에 영어 글 누락");
-console.log(
-  `검증 완료: HTML 언어, 내부 링크 ${checked}개, 초안 제외, RSS·사이트맵·검색·공유 이미지`
+// The unlisted reader must remain an empty, non-indexable shell at build time.
+for (const path of ["unlisted/index.html", "en/unlisted/index.html"]) {
+  const reader = await readFile(join("dist", path), "utf8");
+  assert.match(reader, /<meta name="robots" content="noindex,/);
+  assert.match(reader, /data-pagefind-ignore="all"/);
+  assert.doesNotMatch(reader, /data-pagefind-body|[a-f0-9]{32}\.[a-f0-9]{64}/);
+}
+for (const name of ["rss.xml", "en/rss.xml", "sitemap-0.xml"]) {
+  assert.ok(
+    !(await readFile(join("dist", name), "utf8")).includes("/unlisted/"),
+    name
+  );
+}
+
+process.stdout.write(
+  `검증 완료: HTML 언어, 내부 링크 ${checked}개, 초안 제외, RSS·사이트맵·검색·공유 이미지·미등록 글\n`
 );

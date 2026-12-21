@@ -14,6 +14,7 @@ const posts = defineCollection({
       modDatetime: z.date().optional().nullable(),
       title: z.string(),
       draft: z.boolean().optional(),
+      unlisted: z.boolean().optional(),
       tags: z.array(z.string()).default([]),
       coverImage: z.string().trim().optional(),
       ogImage: image().or(z.string()).optional(),

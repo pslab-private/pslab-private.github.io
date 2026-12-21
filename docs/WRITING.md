@@ -158,3 +158,18 @@ src/content/posts/_2026/my-note.md     → /posts/my-note/
 - 프로덕션 코드·비공개 로컬 모듈이 본문이나 첨부 자료에 없는지 확인하고, 코드·의사코드의 라이브러리 공개 출처를 연결합니다.
 - `draft: false`로 바꾸고 GitHub의 `main`에 반영합니다. 검증과 배포가 자동 실행됩니다.
 - Actions의 배포 성공 여부를 확인합니다. 로컬에서도 검증하려면 `pnpm test`, `pnpm build`, `pnpm verify`를 실행할 수 있습니다.
+
+## 링크로만 공유하는 미등록 글
+
+별도 **미등록 글**은 두 언어의 원문과 미디어를 로컬 `.unlisted/<slug>/`에 둡니다. 공개 저장소이므로 원문이나 키는 커밋하지 않습니다. 기존에 일반 글로 올렸다면 이 기능으로 이전 공개 이력이 지워지지는 않습니다.
+
+1. 이 폴더에 `ko.md`, `en.md`, `media/`를 준비합니다. 일반 글과 같은 제목, 요약, 날짜와 태그를 쓰고 양쪽에 `unlisted: true`, `draft: false`를 넣습니다. `src/content/posts`에 `unlisted: true`만 지정하면 목록과 일반 글 생성에서 제외됩니다. 이 위치와 `public/`에는 미등록 원본을 넣지 마세요.
+2. Markdown 본문에서 `/media/<slug>/파일명`으로 로컬 이미지와 영상·포스터를 참조합니다. 한 폴더의 파일을 두 언어가 공유합니다. 기본 Markdown과 이미지·동영상 태그용이며 외부 스크립트나 MDX 컴포넌트를 사용하지 않습니다.
+3. `pnpm unlisted <slug>`를 실행합니다. 원문을 고칠 때도 같은 명령을 실행하면 기존 링크가 유지됩니다. 두 언어와 미디어를 [AES-GCM](https://developer.mozilla.org/en-US/docs/Web/API/SubtleCrypto/encrypt)으로 묶은 `public/unlisted/<임의 ID>.bin`만 배포합니다. `pnpm test`, `pnpm build`, `pnpm verify`로 확인합니다.
+4. 배포 후 로컬 `link.txt`에 저장된 전체 주소를 수신자에게 전달합니다. [URL의 # 이후 부분](https://developer.mozilla.org/en-US/docs/Web/URI/Reference/Fragment)에 열람 키가 있습니다. 미등록 화면에는 검색 색인 제외 지시가 있고, 일반 목록·태그·RSS·사이트맵·Pagefind에 실리지 않습니다.
+
+**링크를 전달받은 사람은 누구든 읽거나 저장할 수 있습니다.** 링크는 만료되지 않으며 계정 인증도 없습니다. 공개 이슈·커밋·로그에 링크를 넣지 마세요. 원문과 `link.txt`는 저장소 외부에 따로 백업합니다. 파일을 내리더라도 이전 Git 이력이나 이미 받은 사본은 남을 수 있습니다.
+
+### 일반 공개로 전환하기
+
+로컬 원문을 한국어·영어 글 경로에 각각 복사하고 `unlisted`를 제거합니다. 미디어를 `public/media/<slug>/`에 복사한 뒤 공개용 정보와 두 언어의 발행일을 다시 확인합니다. 필요한 경우 해당 ID의 암호화된 파일을 배포 대상에서 빼고 빌드·검증 후 공개합니다.
